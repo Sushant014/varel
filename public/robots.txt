@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Configure the canonical storefront URL and add its sitemap before production launch.
